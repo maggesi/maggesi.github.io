@@ -41,6 +41,16 @@ are committed; export never means publication approval.
 
 ## Clean-clone build
 
+Quarto formats the publications list and offers `data/publications.bib` as a
+download. If `data/publication-details.json` is present, a pre-render script
+generates the matching pages in `papers/` from that file and the BibTeX snapshot.
+The detail records use BibTeX keys and may include a `summary` or an approved
+`abstract` with an `abstract_source` link naming its source and license. The
+`access` list contains public HTTPS links with version labels. Each link has
+`label` and `url` fields.
+The generated `papers/` directory is reserved for the script. Keep the approved
+snapshots as the inputs to this build.
+
 From a standalone clone of this repository:
 
 ```sh

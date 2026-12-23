@@ -1,6 +1,9 @@
 project:
   type: website
   output-dir: _site
+  pre-render: python3 scripts/prepare_publications.py
+  resources:
+    - data/publications.bib
 
 website:
   title: "Marco Maggesi"

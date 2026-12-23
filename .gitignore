@@ -3,5 +3,6 @@ _site/
 /.cache/
 .DS_Store
 __pycache__/
+/papers/
 
 **/*.quarto_ipynb
