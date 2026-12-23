@@ -63,10 +63,13 @@ another branch cannot deploy. The deploy job alone receives `pages: write` and
 GitHub Pages uses GitHub Actions as its publishing source. Approved updates
 pushed to `main` trigger a build and deployment to <https://maggesi.github.io/>.
 
-## Licensing status
+## Licensing
 
-Earlier history contains a CC0 1.0 license. This prototype does not apply a new
-blanket license. Removing the license from the current tree does not revoke
-rights already granted for earlier versions. Prospective treatment of website
-text, code, images, and third-party material requires an explicit owner decision
-before content migration.
+The [BSD 3-Clause License](LICENSE-BSD-3-Clause) applies to the original code
+and configuration in `Makefile`, `_quarto.yml`, `styles.css`,
+`scripts/check_site.py`, `scripts/clean.py`, and `.github/workflows/publish.yml`.
+
+Website text, photographs, CVs, publications, data, and third-party materials
+are governed by their applicable rights and any notices accompanying them. There
+is no general reuse license for those materials. Earlier versions retain any
+permissions already granted under CC0 1.0.
