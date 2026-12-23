@@ -51,6 +51,11 @@ The detail records use BibTeX keys and may include a `summary` or an approved
 The generated `papers/` directory is reserved for the script. Keep the approved
 snapshots as the inputs to this build.
 
+The Talks page reads the optional `data/talks.json` snapshot. It uses stable
+talk IDs and an optional `publications` mapping from BibTeX keys to `presented`
+or `discussed`. The build generates the links in both directions. It fails on
+unknown publication keys so a talk cannot silently link to a missing record.
+
 From a standalone clone of this repository:
 
 ```sh

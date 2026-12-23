@@ -4,5 +4,6 @@ _site/
 .DS_Store
 __pycache__/
 /papers/
+/_generated-talks.qmd
 
 **/*.quarto_ipynb

@@ -1,0 +1,5 @@
+---
+title: "Selected talks"
+filters:
+  - scripts/talks_content.lua
+---
