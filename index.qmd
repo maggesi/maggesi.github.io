@@ -1,10 +1,11 @@
 ---
-title: "Academic website prototype"
+title: "Marco Maggesi"
 ---
 
-This is a minimal infrastructure prototype for Marco Maggesi's academic
-website. Academic content, navigation, and visual design will be developed only
-after the build and publication workflow has been reviewed.
+I am an associate professor of mathematical logic at the University of
+Florence, in the Department of Mathematics and Computer Science “Ulisse Dini”.
+My research includes the formalization of mathematics and the use of proof
+assistants to verify mathematical proofs.
 
-No curriculum vitae or publication records have been released through this
-prototype.
+[Curriculum vitae](https://sites.google.com/unifi.it/maggesi/curriculum) ·
+[University profile](https://cercachi.unifi.it/p-doc2-0-0-A-3f2b3429332731.html)
