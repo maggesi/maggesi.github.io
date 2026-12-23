@@ -1,0 +1,10 @@
+---
+title: "Academic website prototype"
+---
+
+This is a minimal infrastructure prototype for Marco Maggesi's academic
+website. Academic content, navigation, and visual design will be developed only
+after the build and publication workflow has been reviewed.
+
+No curriculum vitae or publication records have been released through this
+prototype.

@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Marco Maggesi"
+  site-url: "https://maggesi.github.io/"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+format:
+  html:
+    lang: en
+    theme: cosmo
+    css: styles.css
+    toc: false
+
+execute:
+  freeze: false

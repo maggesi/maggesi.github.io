@@ -1,0 +1,11 @@
+:root {
+  --prototype-accent: #315a7d;
+}
+
+.quarto-title-block .title {
+  color: var(--prototype-accent);
+}
+
+main.content {
+  max-width: 52rem;
+}
