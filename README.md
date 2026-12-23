@@ -52,7 +52,7 @@ make check
 committed. The check walks the complete output, rejects symlinks and common
 private/source files, and scans textual artifacts for local absolute paths.
 
-## Prepared GitHub Pages deployment
+## GitHub Pages deployment
 
 `.github/workflows/publish.yml` uses the same `make build` and `make check`
 commands on hosted Linux. Pull requests may validate the build, but artifact
@@ -60,11 +60,8 @@ upload and deployment are conditional on `refs/heads/main`; a manual run from
 another branch cannot deploy. The deploy job alone receives `pages: write` and
 `id-token: write` permissions.
 
-The existing remote default branch was `master` when this prototype was
-prepared. Therefore the workflow cannot deploy until the owner explicitly
-approves a transition to stable `main`, pushes the reviewed changes, and selects
-GitHub Actions as the Pages source. No remote setting or deployment is changed
-by this repository tree.
+GitHub Pages uses GitHub Actions as its publishing source. Approved updates
+pushed to `main` trigger a build and deployment to <https://maggesi.github.io/>.
 
 ## Licensing status
 
