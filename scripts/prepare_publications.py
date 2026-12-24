@@ -50,8 +50,13 @@ def render_page(record, details, talks):
             if field == "abstract":
                 lines.extend([access_link(details["abstract_source"]), ""])
             break
-    if details.get("access"):
-        lines.extend(["## Open access", "", *(access_link(item) for item in details["access"]), ""])
+    for field, heading in (
+        ("preprints", "Preprints"),
+        ("access", "Open access"),
+        ("catalogs", "Databases and repositories"),
+    ):
+        if details.get(field):
+            lines.extend([f"## {heading}", "", *(access_link(item) for item in details[field]), ""])
     if talks:
         lines.extend(["## Related talks", ""])
         for talk_id, talk, relation in talks:
