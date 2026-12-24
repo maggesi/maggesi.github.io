@@ -8,6 +8,11 @@ project:
 website:
   title: "Marco Maggesi"
   site-url: "https://maggesi.github.io/"
+  announcement:
+    content: "This website is under construction. Its academic content is still incomplete. For now, please visit my [current website](https://sites.google.com/unifi.it/maggesi/)."
+    type: info
+    position: below-navbar
+    dismissable: false
   navbar:
     left:
       - href: index.qmd
