@@ -1,0 +1,984 @@
+{
+  "bilotta2026growing": {
+    "title": "Growing HOLMS: A Verified Automated Prover for Grzegorczyk Logic in HOL Light",
+    "summary": "The paper adds a certified prover for Grzegorczyk logic to HOL Light. It translates formulas into Gödel–Löb logic and uses HOLMS to obtain either a checked proof of the original formula or a verified countermodel.",
+    "preprints": [
+      {
+        "label": "Extended version (IMT Lucca repository)",
+        "url": "https://hdl.handle.net/20.500.11771/41542"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version and original abstract (Springer, CC BY 4.0)",
+        "url": "https://link.springer.com/chapter/10.1007/978-3-032-32589-1_25"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/ijcar/BilottaMB26"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/105047031039"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001856041500025"
+      }
+    ]
+  },
+  "bilotta2026modular": {
+    "title": "A Modular Framework for Proof-Search via Formalised Modal Completeness in HOL Light",
+    "summary": "The authors extend HOLMS to support seven normal modal logics in a shared framework. Their implementation uses formal results relating proof systems to semantics to return either a proof or a certified countermodel, depending on the input.",
+    "access": [
+      {
+        "label": "Published version and original abstract (Schloss Dagstuhl, CC BY 4.0)",
+        "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CSL.2026.18"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/csl/BilottaMB26"
+      },
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1454852"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/105037312259"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001781180800017"
+      }
+    ]
+  },
+  "amato2025displayed": {
+    "title": "Displayed Universal Algebra in UniMath: Basic Definitions and Results",
+    "summary": "The paper develops displayed algebras in UniMath. The idea is to describe extra algebraic structure over an existing algebra and reason about the two layers separately. The authors illustrate the construction with examples including products and subalgebras.",
+    "access": [
+      {
+        "label": "Publisher PDF (CEUR, CC BY 4.0)",
+        "url": "https://ceur-ws.org/Vol-4039/paper04.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "DBLP",
+        "url": "https://dblp.org/rec/conf/ictcs/AmatoCMB25"
+      },
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1439594"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/105018669071"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001892033000013"
+      }
+    ]
+  },
+  "perinibrogi2025analysing": {
+    "title": "Analysing Collective Adaptive Systems by Proving Theorems",
+    "preprints": [
+      {
+        "label": "HAL",
+        "url": "https://hal.science/hal-04665635"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/inward/record.uri?eid=2-s2.0-85207016419"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001419001900014"
+      },
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1396535"
+      }
+    ]
+  },
+  "amato2025recurrent": {
+    "title": "Recurrent Neural Networks for Guiding Proof Search in Propositional Logic",
+    "access": [
+      {
+        "label": "Publisher PDF (CEUR, CC BY 4.0)",
+        "url": "https://ceur-ws.org/Vol-4039/paper18.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1439595"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/105018670687"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001892033000012"
+      }
+    ]
+  },
+  "bilotta2025modular": {
+    "title": "A Modular Proof of Semantic Completeness for Normal Systems beyond the Modal Cube, Formalised in HOLMS",
+    "access": [
+      {
+        "label": "Publisher PDF (CEUR, CC BY 4.0)",
+        "url": "https://ceur-ws.org/Vol-4039/paper10.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1439489"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001892033000017"
+      }
+    ]
+  },
+  "bilotta2025growing": {
+    "title": "Growing a Modular Framework for Modal Systems: HOLMS",
+    "access": [
+      {
+        "label": "Book of abstracts (Women in Logic)",
+        "url": "https://womeninlogic.org/workshops/2025/wil-book-of-abstracts-2025.pdf"
+      }
+    ]
+  },
+  "maggesi2025intelligenza": {
+    "title": "L'Intelligenza Artificiale non esiste",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1461232"
+      }
+    ]
+  },
+  "bilotta2024growing": {
+    "title": "Growing HOLMS, a HOL Light Library for Modal Systems",
+    "access": [
+      {
+        "label": "Publisher PDF (CEUR, CC BY 4.0)",
+        "url": "https://ceur-ws.org/Vol-3904/paper5.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1411174"
+      }
+    ]
+  },
+  "amato2024universal": {
+    "title": "Universal Algebra in UniMath",
+    "preprints": [
+      {
+        "label": "arXiv:2102.05952",
+        "url": "https://arxiv.org/abs/2102.05952"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Cambridge, CC BY 4.0)",
+        "url": "https://doi.org/10.1017/S0960129524000367"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1366632"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85211986203"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001373455500001"
+      }
+    ]
+  },
+  "maggesi2025rigorous": {
+    "title": "Rigorous Analysis of Idealised Pathfinding Ants in Higher-Order Logic",
+    "preprints": [
+      {
+        "label": "HAL",
+        "url": "https://hal.science/hal-04620418"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1367913"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85209554440"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001419019500018"
+      }
+    ]
+  },
+  "hirschowitz2024variable": {
+    "title": "Variable binding and substitution for (nameless) dummies",
+    "preprints": [
+      {
+        "label": "arXiv:2209.02614",
+        "url": "https://arxiv.org/abs/2209.02614"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (LMCS, CC BY 4.0)",
+        "url": "https://lmcs.episciences.org/13161"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1366173"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85188505726"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001181103500001"
+      }
+    ]
+  },
+  "branchini2023new": {
+    "title": "The New IoT Driven World: Overview and Perspectives",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1348971"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85184855230"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001168100000125"
+      }
+    ]
+  },
+  "maggesi2023mechanising": {
+    "title": "Mechanising Gödel–Löb Provability Logic in HOL Light",
+    "preprints": [
+      {
+        "label": "arXiv:2205.03659",
+        "url": "https://arxiv.org/abs/2205.03659"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Springer, CC BY 4.0)",
+        "url": "https://doi.org/10.1007/s10817-023-09677-z"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1328891"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85169167423"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001057880900001"
+      }
+    ]
+  },
+  "maggesi2023blockchain": {
+    "title": "Blockchain, criptovalute e contratti intelligenti",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1367792"
+      }
+    ]
+  },
+  "hirschowitz2022variable": {
+    "title": "Variable binding and substitution for (nameless) dummies",
+    "preprints": [
+      {
+        "label": "HAL",
+        "url": "https://hal.science/hal-03547002"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Springer, CC BY 4.0)",
+        "url": "https://doi.org/10.1007/978-3-030-99253-8_20"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1366232"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85128445478"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000782446800020"
+      }
+    ]
+  },
+  "ahrens2021bicategories": {
+    "title": "Bicategories in univalent foundations",
+    "preprints": [
+      {
+        "label": "arXiv:1903.01152",
+        "url": "https://arxiv.org/abs/1903.01152"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Cambridge, CC BY 4.0)",
+        "url": "https://doi.org/10.1017/S0960129522000032"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1260414"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85126564877"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000767071800001"
+      }
+    ]
+  },
+  "maggesi2022introduzione": {
+    "title": "Una introduzione visiva al Machine Learning e al Deep Learning",
+    "access": [
+      {
+        "label": "Published PDF (FloRe)",
+        "url": "https://flore.unifi.it/handle/2158/1367452"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1367452"
+      }
+    ]
+  },
+  "ahrens2021presentable": {
+    "title": "Presentable signatures and initial semantics",
+    "preprints": [
+      {
+        "label": "arXiv:1805.03740",
+        "url": "https://arxiv.org/abs/1805.03740"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (LMCS, CC BY 4.0)",
+        "url": "https://lmcs.episciences.org/7511"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1242503"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85121631935"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000658731000017"
+      }
+    ]
+  },
+  "maggesi2021formal": {
+    "title": "A Formal Proof of Modal Completeness for Provability Logic",
+    "preprints": [
+      {
+        "label": "arXiv:2102.05945",
+        "url": "https://arxiv.org/abs/2102.05945"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Schloss Dagstuhl, CC BY 4.0)",
+        "url": "https://doi.org/10.4230/LIPIcs.ITP.2021.26"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1225580"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85115215299"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001515563800024"
+      }
+    ]
+  },
+  "maggesi2020kanren": {
+    "title": "Kanren Light: A Dynamically Semi-Certified Interactive Logic Programming System",
+    "preprints": [
+      {
+        "label": "arXiv:2007.04691",
+        "url": "https://arxiv.org/abs/2007.04691"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1368032"
+      }
+    ]
+  },
+  "amato2020universal": {
+    "title": "Universal Algebra in UniMath",
+    "preprints": [
+      {
+        "label": "arXiv:2007.04840",
+        "url": "https://arxiv.org/abs/2007.04840"
+      }
+    ],
+    "access": [
+      {
+        "label": "Workshop PDF",
+        "url": "https://hott-uf.github.io/2020/HoTTUF_2020_paper_13.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1199467"
+      }
+    ]
+  },
+  "maggesi2020private": {
+    "title": "Private types in Higher Order Logic Programming",
+    "access": [
+      {
+        "label": "Workshop PDF (CC BY)",
+        "url": "https://www.coalg.org/tease-lp/files/2020/05/maggesi-TEASE-LP.pdf"
+      },
+      {
+        "label": "HAL",
+        "url": "https://inria.hal.science/hal-03117762"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1200453"
+      }
+    ]
+  },
+  "ahrens2020reduction": {
+    "title": "Reduction Monads and Their Signatures",
+    "preprints": [
+      {
+        "label": "arXiv:1911.06391",
+        "url": "https://arxiv.org/abs/1911.06391"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (ACM, CC BY 4.0)",
+        "url": "https://doi.org/10.1145/3371099"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1184279"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85085954977"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000685202400032"
+      }
+    ]
+  },
+  "maggesi2020extension": {
+    "title": "Extension and tangential CRF conditions in quaternionic analysis",
+    "preprints": [
+      {
+        "label": "arXiv:1909.12751",
+        "url": "https://arxiv.org/abs/1909.12751"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1172369"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85082687971"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000520647300001"
+      }
+    ]
+  },
+  "ahrens2019bicategories": {
+    "title": "Bicategories in Univalent Foundations",
+    "preprints": [
+      {
+        "label": "arXiv:1903.01152",
+        "url": "https://arxiv.org/abs/1903.01152"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Schloss Dagstuhl, CC BY 3.0)",
+        "url": "https://doi.org/10.4230/LIPIcs.FSCD.2019.5"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1158732"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85068065003"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001587812900005"
+      }
+    ]
+  },
+  "ahrens2019modular": {
+    "title": "Modular Specification of Monads Through Higher-Order Presentations",
+    "preprints": [
+      {
+        "label": "arXiv:1903.00922",
+        "url": "https://arxiv.org/abs/1903.00922"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Schloss Dagstuhl, CC BY 3.0)",
+        "url": "https://doi.org/10.4230/LIPIcs.FSCD.2019.6"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1158730"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85068072050"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001587812900006"
+      }
+    ]
+  },
+  "maggesi2018formalization": {
+    "title": "A Formalization of Metric Spaces in HOL Light",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1080621"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85016629643"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000419986900005"
+      }
+    ]
+  },
+  "maggesi2018elementary": {
+    "title": "Some elementary remarks on lci algebraic cycles",
+    "preprints": [
+      {
+        "label": "arXiv:1612.04570",
+        "url": "https://arxiv.org/abs/1612.04570"
+      }
+    ],
+    "access": [
+      {
+        "label": "Journal PDF (free access)",
+        "url": "https://www.rivmat.unipr.it/fulltext/2018-9-2/Riv_Parma_9-2_2018_08.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1149388"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000467680200008"
+      }
+    ]
+  },
+  "ahrens2018highlevel": {
+    "title": "High-Level Signatures and Initial Semantics",
+    "access": [
+      {
+        "label": "Published version (Schloss Dagstuhl, CC BY 3.0)",
+        "url": "https://doi.org/10.4230/LIPIcs.CSL.2018.4"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1138278"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85053034158"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001572818400004"
+      }
+    ]
+  },
+  "gabrielli2017formalizing": {
+    "title": "Formalizing Basic Quaternionic Analysis",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1090335"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/85029532542"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000478660800015"
+      }
+    ]
+  },
+  "maggesi2015symbolic": {
+    "title": "A symbolic approach to abstract algebra in HOL Light",
+    "access": [
+      {
+        "label": "Workshop PDF",
+        "url": "https://cicm-conference.org/2015/fm4m/FMM_2015_paper_1.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1105060"
+      }
+    ]
+  },
+  "maggesi2015formalisation": {
+    "title": "A formalisation of metric spaces in HOL Light",
+    "access": [
+      {
+        "label": "Workshop PDF",
+        "url": "https://cicm-conference.org/2015/fm4m/FMM_2015_paper_3.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1105063"
+      }
+    ]
+  },
+  "maggesi2015esplosione": {
+    "title": "Matematica, l'esplosione continua",
+    "access": [
+      {
+        "label": "Free PDF (Unione Matematica Italiana)",
+        "url": "https://umi.dm.unibo.it/wp-content/uploads/2015/12/volume.pdf"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1104590"
+      }
+    ]
+  },
+  "hirschowitz2012initial": {
+    "title": "Initial Semantics for Strengthened Signatures",
+    "preprints": [
+      {
+        "label": "arXiv:1202.3499",
+        "url": "https://arxiv.org/abs/1202.3499"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (EPTCS, CC BY)",
+        "url": "https://doi.org/10.4204/EPTCS.77.5"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/605825"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/84954564851"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000219687100006"
+      }
+    ]
+  },
+  "hirschowitz2012nested": {
+    "title": "Nested Abstract Syntax in Coq",
+    "preprints": [
+      {
+        "label": "HAL",
+        "url": "https://hal.science/hal-01294214"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/405868"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/84868541970"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000307334900005"
+      }
+    ]
+  },
+  "ciolli2011certified": {
+    "title": "A Certified Proof of the Cartan Fixed Point Theorems",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/367145"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/80053051054"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000295088700004"
+      }
+    ]
+  },
+  "hirschowitz2010modules": {
+    "title": "Modules over monads and initial semantics",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/385432"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/77549087650"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000276120600010"
+      }
+    ]
+  },
+  "maggesi2007favorire": {
+    "title": "Favorire la diffusione di WIMS in Italia",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/605895"
+      }
+    ]
+  },
+  "hirschowitz2007higher": {
+    "title": "Higher-order theories",
+    "preprints": [
+      {
+        "label": "arXiv:0704.2900",
+        "url": "https://arxiv.org/abs/0704.2900"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1104595"
+      }
+    ]
+  },
+  "hirschowitz2007modules": {
+    "title": "Modules over Monads and Linearity",
+    "preprints": [
+      {
+        "label": "arXiv:cs/0608051",
+        "url": "https://arxiv.org/abs/cs/0608051"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/594198"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/38149007775"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000247863700016"
+      }
+    ]
+  },
+  "maggesi2006verifica": {
+    "title": "Verifica automatica del ragionamento matematico",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/598814"
+      }
+    ]
+  },
+  "ancona2005quantum": {
+    "title": "On the Quantum Cohomology of Some Fano Threefolds",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/605883"
+      },
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/25144467842"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:000227780500004"
+      }
+    ]
+  },
+  "hirschowitz2004modules": {
+    "title": "Modules over monads and typoids",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1105072"
+      }
+    ]
+  },
+  "ancona2004quantum": {
+    "title": "On the quantum cohomology of Fano bundles over projective spaces",
+    "preprints": [
+      {
+        "label": "arXiv:math/0012046",
+        "url": "https://arxiv.org/abs/math/0012046"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/598816"
+      }
+    ]
+  },
+  "maggesi2004information": {
+    "title": "Information technology implications for mathematics: a view from the French riviera",
+    "access": [
+      {
+        "label": "Manuscript (FloRe)",
+        "url": "https://flore.unifi.it/handle/2158/1105241"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/1105241"
+      }
+    ]
+  },
+  "dionisi2003minimal": {
+    "title": "Minimal resolution of general stable rank-2 vector bundles on $P^2$",
+    "preprints": [
+      {
+        "label": "arXiv:math/0002169",
+        "url": "https://arxiv.org/abs/math/0002169"
+      }
+    ],
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/598813"
+      }
+    ]
+  },
+  "maggesi1996singular": {
+    "title": "$M_{P^3}(0,2d^2)$ is singular",
+    "catalogs": [
+      {
+        "label": "FloRe",
+        "url": "https://flore.unifi.it/handle/2158/253731"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:A1996UQ93400007"
+      }
+    ]
+  },
+  "perinibrogi2025bridging": {
+    "title": "Bridging higher-order logic and efficient computations for a rigorous analysis of idealised pathfinding ants",
+    "catalogs": [
+      {
+        "label": "Scopus",
+        "url": "https://www.scopus.com/pages/publications/105028165576"
+      },
+      {
+        "label": "Web of Science",
+        "url": "https://www.webofscience.com/wos/woscc/full-record/WOS:001661374000001"
+      }
+    ]
+  }
+}

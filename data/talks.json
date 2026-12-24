@@ -1,0 +1,46 @@
+{
+  "colombaria-2026-neuro-symbolic-methods": {
+    "title": "Metodi neuro-simbolici in matematica",
+    "date": "2026-05-28",
+    "event": "Le fragilità dell’intelligenza artificiale · Accademia La Colombaria",
+    "links": [
+      {
+        "label": "Event programme",
+        "url": "https://www.colombaria.it/le-fragilita-dellintelligenza-artificiale/"
+      },
+      {
+        "label": "Recording",
+        "url": "https://www.youtube.com/watch?v=SbFBTCh_D9g"
+      }
+    ]
+  },
+  "cagliari-2025-universal-algebra": {
+    "title": "Explaining Universal Algebra to the Computer: Formal Foundations and Emerging Directions",
+    "date": "2025-05-08",
+    "event": "Logic seminar · University of Cagliari",
+    "links": [
+      {
+        "label": "Seminar announcement and abstract",
+        "url": "https://web.unica.it/unica/en/news_avvisi_s1.page?contentId=AVS495726"
+      }
+    ],
+    "publications": {
+      "amato2025displayed": "discussed"
+    }
+  },
+  "itaca-2022-categories-bicategories": {
+    "title": "Categories and Bicategories in UniMath",
+    "date": "2022-12-22",
+    "event": "3rd ItaCa Workshop",
+    "links": [
+      {
+        "label": "Programme",
+        "url": "https://progetto-itaca.github.io/ItaCa-22/programme/"
+      },
+      {
+        "label": "Speaker page and recording link",
+        "url": "https://progetto-itaca.github.io/ItaCa-22/speakers/"
+      }
+    ]
+  }
+}

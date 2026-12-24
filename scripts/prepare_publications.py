@@ -35,9 +35,14 @@ def access_link(item):
     return f'- [{item["label"]}](<{url}>)'
 
 
-def render_page(record, details, talks):
+def bibtex_entries(text):
+    """Map each key to its entry exactly as written in the public snapshot."""
+    entries = re.finditer(r"^@\w+\{([^,\s]+),\n.*?^\}$", text, re.M | re.S)
+    return {entry.group(1): entry.group(0) for entry in entries}
+
+
+def render_page(record, bibtex, details, talks):
     key = record["id"]
-    bibtex = pandoc("-f", "csljson", "-t", "bibtex", source=json.dumps([record])).strip()
     lines = [
         "---", f'title: {json.dumps(details.get("title", record["title"]), ensure_ascii=False)}',
         "bibliography: ../data/publications.bib", f'nocite: "@{key}"',
@@ -113,13 +118,14 @@ def main():
         for record in records
     }
     talks_content, related = render_talks(talks, titles)
+    entries = bibtex_entries(BIBLIOGRAPHY.read_text(encoding="utf-8"))
     pages = {}
     for record in records:
         key = record["id"]
         if key in details or key in related:
             if not KEY.fullmatch(key) or key in pages:
                 raise ValueError(f"Invalid or duplicate publication key: {key!r}")
-            pages[key] = render_page(record, details.get(key, {}), related.get(key, []))
+            pages[key] = render_page(record, entries[key], details.get(key, {}), related.get(key, []))
 
     write_talks_include(talks_content)
 
