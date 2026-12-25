@@ -1,4 +1,20 @@
 {
+  "balestra2026sequent": {
+    "title": "Sequent Calculus Proof Search with Reinforcement Learning",
+    "summary": "The paper uses reinforcement learning to search for sequent calculus proofs in intuitionistic propositional logic. A neural network guides a Monte Carlo tree search, and the proofs found in each round become training data for the next.",
+    "preprints": [
+      {
+        "label": "SSRN",
+        "url": "https://doi.org/10.2139/ssrn.6989775"
+      }
+    ],
+    "access": [
+      {
+        "label": "Published version (Elsevier, CC BY 4.0)",
+        "url": "https://www.sciencedirect.com/science/article/pii/S0304397526005979"
+      }
+    ]
+  },
   "bilotta2026growing": {
     "title": "Growing HOLMS: A Verified Automated Prover for Grzegorczyk Logic in HOL Light",
     "summary": "The paper adds a certified prover for Grzegorczyk logic to HOL Light. It translates formulas into Gödel–Löb logic and uses HOLMS to obtain either a checked proof of the original formula or a verified countermodel.",
