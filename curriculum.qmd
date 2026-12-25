@@ -1,0 +1,8 @@
+---
+title: "Curriculum vitae"
+generated: _generated-cv.qmd
+filters:
+  - scripts/generated_content.lua
+---
+
+See also my [publications](publications.qmd) and [talks](talks.qmd).

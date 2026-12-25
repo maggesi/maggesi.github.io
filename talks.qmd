@@ -1,5 +1,6 @@
 ---
 title: "Talks"
+generated: _generated-talks.qmd
 filters:
-  - scripts/talks_content.lua
+  - scripts/generated_content.lua
 ---

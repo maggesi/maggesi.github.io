@@ -9,5 +9,5 @@ Florence, in the Department of Mathematics and Computer Science “Ulisse Dini�
 My research includes the formalization of mathematics and the use of proof
 assistants to verify mathematical proofs.
 
-[Curriculum vitae](https://sites.google.com/unifi.it/maggesi/curriculum) ·
+[Curriculum vitae](curriculum.qmd) ·
 [University profile](https://cercachi.unifi.it/p-doc2-0-0-A-3f2b3429332731.html)

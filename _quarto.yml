@@ -24,6 +24,8 @@ website:
         text: Publications
       - href: talks.qmd
         text: Talks
+      - href: curriculum.qmd
+        text: Curriculum
 
 format:
   html:

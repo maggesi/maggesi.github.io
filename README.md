@@ -35,8 +35,8 @@ URL, and inspect the home page at desktop and narrow viewport widths. A local
 build and artifact check do not publish anything.
 
 The public checkout includes `.public-export-target`, a fixed guard used by the
-private export tool. `data/publications.bib` is currently an empty, identified
-snapshot placeholder. Exported changes must be reviewed with Git before they
+private export tool. The files in `data/`
+are snapshots written by that tool. Exported changes must be reviewed with Git before they
 are committed; export never means publication approval.
 
 ## Clean-clone build
@@ -58,6 +58,9 @@ or `discussed`. The build generates the links in both directions. It fails on
 unknown publication keys so a talk cannot silently link to a missing record.
 Talks are listed by year, newest first, with their event, place, date, and
 category.
+
+The Curriculum page reads the optional `data/cv.json` snapshot: a list of
+sections, each with dated entries.
 
 From a standalone clone of this repository:
 

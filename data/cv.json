@@ -1,0 +1,520 @@
+{
+  "sections": [
+    {
+      "id": "positions",
+      "title": "Positions",
+      "entries": [
+        {
+          "title": "Associate Professor in Mathematical Logic",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "place": "Florence, Italy",
+          "start": "2022-01-01",
+          "end": "present"
+        },
+        {
+          "title": "Researcher in Geometry",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "place": "Florence, Italy",
+          "start": "2005-03-01",
+          "end": "2021-12-31"
+        },
+        {
+          "title": "CNRS Researcher (fixed-term contract)",
+          "organization": "Laboratoire J.A. Dieudonné, CNRS – Université de Nice–Sophia Antipolis",
+          "place": "Nice, France",
+          "start": "2003-12-01",
+          "end": "2004-11-30"
+        },
+        {
+          "title": "Research Fellow",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "place": "Florence, Italy",
+          "start": "2000",
+          "end": "2003"
+        },
+        {
+          "title": "Study abroad scholarship funded by CNR (Italian National Research Council)",
+          "organization": "Laboratoire J.A. Dieudonné, CNRS – Université de Nice–Sophia Antipolis",
+          "place": "Nice, France",
+          "start": "2001-05-13",
+          "end": "2002-05-12"
+        },
+        {
+          "title": "Research Fellow",
+          "organization": "Department of Mathematics, University of Milan",
+          "place": "Milan, Italy",
+          "start": "2000",
+          "end": "2001"
+        }
+      ]
+    },
+    {
+      "id": "habilitations",
+      "title": "National scientific habilitations",
+      "entries": [
+        {
+          "title": "Full Professor, field 01/A1 (Mathematical Logic and Complementary Mathematics)",
+          "start": "2026-06-10",
+          "end": "2038-06-10"
+        },
+        {
+          "title": "Associate Professor, field 01/A2 (Geometry and Algebra)",
+          "start": "2021-05-24",
+          "end": "2030-05-24"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "title": "Education",
+      "entries": [
+        {
+          "title": "PhD in Mathematics (Algebraic Geometry)",
+          "organization": "University of Florence",
+          "place": "Florence, Italy",
+          "detail": "Thesis: “Some results on holomorphic vector bundles on projective spaces”. Advisor: Vincenzo Ancona.",
+          "start": "2000-02-28"
+        },
+        {
+          "title": "Degree in Mathematics",
+          "organization": "University of Florence",
+          "place": "Florence, Italy",
+          "detail": "Grade: 110/110 with honours.",
+          "start": "1994"
+        }
+      ]
+    },
+    {
+      "id": "visits",
+      "title": "Research periods abroad",
+      "entries": [
+        {
+          "title": "Participant, Trimester Program “Prospects of Formal Mathematics”",
+          "organization": "Hausdorff Research Institute for Mathematics",
+          "place": "Bonn, Germany",
+          "start": "2024-08-04",
+          "end": "2024-08-16",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.mathematics.uni-bonn.de/him/programs/past/him-trimester-program-prospects-of-formal-mathematics"
+            }
+          ]
+        },
+        {
+          "title": "Scientific mission, funded by EUTypes",
+          "organization": "School of Computer Science, University of Birmingham",
+          "place": "Birmingham, United Kingdom",
+          "start": "2018-02-10",
+          "end": "2018-02-24"
+        },
+        {
+          "title": "Invited guest",
+          "organization": "Academy of Mathematics and Systems Science, Chinese Academy of Sciences",
+          "place": "Beijing, China",
+          "start": "2016-09-10",
+          "end": "2016-09-26"
+        },
+        {
+          "title": "Participant, IHP Trimester “Semantics of proofs and certified mathematics”",
+          "organization": "Institut Henri Poincaré",
+          "place": "Paris, France",
+          "start": "2015-05-02",
+          "end": "2015-05-16"
+        },
+        {
+          "title": "Invited guest",
+          "organization": "New York University Abu Dhabi",
+          "place": "Abu Dhabi, United Arab Emirates",
+          "start": "2013-12-12",
+          "end": "2013-12-17"
+        },
+        {
+          "title": "Visiting associate professor (Maître de conférences invité)",
+          "organization": "Laboratoire J.A. Dieudonné, CNRS – Université de Nice–Sophia Antipolis",
+          "place": "Nice, France",
+          "start": "2009-01-01",
+          "end": "2009-02-01"
+        },
+        {
+          "title": "Scientific mission, funded by GNSAGA–INdAM",
+          "organization": "Laboratoire J.A. Dieudonné, CNRS – Université de Nice–Sophia Antipolis",
+          "place": "Nice, France",
+          "start": "2008-01-25",
+          "end": "2008-02-20"
+        },
+        {
+          "title": "Visiting associate professor (Maître de conférences invité)",
+          "organization": "Laboratoire J.A. Dieudonné, CNRS – Université de Nice–Sophia Antipolis",
+          "place": "Nice, France",
+          "start": "2005-10-01",
+          "end": "2005-12-31"
+        },
+        {
+          "title": "Visiting associate professor (Maître de conférences invité), Algebraic Geometry team",
+          "organization": "Laboratoire J.A. Dieudonné, CNRS – Université de Nice–Sophia Antipolis",
+          "place": "Nice, France",
+          "start": "2002-09-01",
+          "end": "2003-02"
+        }
+      ]
+    },
+    {
+      "id": "service",
+      "title": "Appointments and service",
+      "entries": [
+        {
+          "title": "Member of the Academic Board of the PhD Programme in Mathematics, Computer Science and Statistics",
+          "organization": "University of Florence, University of Perugia, INdAM and CIAFM",
+          "detail": "Cycle XL, academic year 2024–2025.",
+          "start": "2024-06-13",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.phdmatinfstat.unifi.it/"
+            }
+          ]
+        },
+        {
+          "title": "Member of the Scientific Committee",
+          "organization": "Scuola Matematica Interuniversitaria (SMI)",
+          "start": "2024-04-27",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.smi-math.unipr.it/"
+            }
+          ]
+        },
+        {
+          "title": "Member of the Board of Trustees and of the Executive Board",
+          "organization": "Consorzio Interuniversitario per l’Alta Formazione in Matematica (CIAFM)",
+          "start": "2024-04-27",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://ciafm.org/"
+            }
+          ]
+        },
+        {
+          "title": "Coordinator of the Teaching Committee",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "start": "2024-04-18",
+          "end": "present"
+        },
+        {
+          "title": "Vice-Director of the Department",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "start": "2023-02-28",
+          "end": "present"
+        },
+        {
+          "title": "Member of the Scientific Board, “Mathematics for Artificial Intelligence and Machine Learning” group",
+          "organization": "Unione Matematica Italiana (UMI)",
+          "start": "2020-09-01",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://aiml.unich.it/"
+            }
+          ]
+        },
+        {
+          "title": "Chair of the selection committee for a teaching position in Mathematics and Physics",
+          "organization": "Air Force Military School “G. Douhet”",
+          "place": "Florence, Italy",
+          "start": "2019-06-25"
+        },
+        {
+          "title": "Member of the Academic Board of the PhD Programme in Mathematics, Computer Science and Statistics",
+          "organization": "University of Florence",
+          "detail": "Cycles XXVI, XXVII and XXVIII.",
+          "start": "2010",
+          "end": "2014",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.phdmatinfstat.unifi.it/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "editorial",
+      "title": "Editorial activities",
+      "entries": [
+        {
+          "title": "Editor, *Annals of Formalized Mathematics*",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://afm.episciences.org/"
+            }
+          ]
+        },
+        {
+          "title": "Member of the Program Committee, ITP 2024 – 15th International Conference on Interactive Theorem Proving",
+          "place": "Tbilisi, Georgia",
+          "start": "2024-09-09",
+          "end": "2024-09-14",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.viam.science.tsu.ge/itp2024/"
+            }
+          ]
+        },
+        {
+          "title": "Member of the Program Committee, ITP 2023 – 14th International Conference on Interactive Theorem Proving",
+          "place": "Białystok, Poland",
+          "start": "2023-07-31",
+          "end": "2023-08-04",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://mizar.uwb.edu.pl/ITP2023/"
+            }
+          ]
+        },
+        {
+          "title": "Member of the Program Committee, miniKanren 2022 – miniKanren and Relational Programming Workshop (ICFP 2022)",
+          "place": "Ljubljana, Slovenia",
+          "start": "2022-09-16",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://icfp22.sigplan.org/home/minikanren-2022"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "organization",
+      "title": "Organization of conferences and schools",
+      "entries": [
+        {
+          "title": "Session “Mathematics for Artificial Intelligence and Machine Learning”, Congress of the Italian Mathematical Union",
+          "place": "Pisa, Italy",
+          "start": "2023-09-06",
+          "end": "2023-09-08",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://umi.dm.unibo.it/congresso2023/programma/sezioni-speciali/ss3-matematica-per-lintelligenza-artificiale-e-il-machine-learning/"
+            }
+          ]
+        },
+        {
+          "title": "School on Univalent Mathematics",
+          "organization": "Scuola Matematica Interuniversitaria (SMI)",
+          "place": "Cortona, Italy",
+          "start": "2022-07-17",
+          "end": "2022-07-23",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://unimath.github.io/cortona2022/"
+            }
+          ]
+        },
+        {
+          "title": "School and Workshop on Univalent Mathematics",
+          "organization": "COST Action CA15123 EUTypes",
+          "place": "Birmingham, United Kingdom",
+          "start": "2019-04-01",
+          "end": "2019-04-05",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://unimath.github.io/bham2019/"
+            }
+          ]
+        },
+        {
+          "title": "GnCS 2017 – Geometry and Computer Science",
+          "organization": "University of Chieti–Pescara",
+          "place": "Pescara, Italy",
+          "start": "2017-02-08",
+          "end": "2017-02-10",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.sci.unich.it/gncs2017/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "projects",
+      "title": "Research projects",
+      "entries": [
+        {
+          "title": "SIZE4Mi: Artificial Intelligence applied to spinning (Italian Ministry of Economic Development, MISE)",
+          "organization": "University of Florence",
+          "detail": "Co-leader of the research unit.",
+          "start": "2023-04-03",
+          "end": "2027-04-02",
+          "expected": true
+        },
+        {
+          "title": "Innovation for the Advanced Control and Management of Energy Grids (PIA programme, Puglia Region)",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "detail": "Co-leader for the department.",
+          "start": "2020-02-22",
+          "end": "present"
+        },
+        {
+          "title": "Development and Application of LSTM Neural Networks for Predictive Analysis of Time Series in Large-Scale Retail",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "detail": "Principal investigator. Industrial agreement funding a 12-month research fellowship.",
+          "start": "2020-02-01",
+          "end": "2021-01-31"
+        },
+        {
+          "title": "Study on New Practical Applications of Machine Learning Algorithms to Predictive Maintenance Problems within the H2020 MADEin4 Project",
+          "organization": "Department of Mathematics and Computer Science “Ulisse Dini”, University of Florence",
+          "detail": "Leader for the department. Industrial project of the Interuniversity Department of Regional and Urban Studies and Planning (DIST).",
+          "start": "2020-01-01",
+          "end": "2020-12-31"
+        },
+        {
+          "title": "Formalization of Queries in Databases (Ente Cassa di Risparmio di Firenze)",
+          "detail": "Principal investigator.",
+          "start": "2015-10-01",
+          "end": "2016-09-30"
+        },
+        {
+          "title": "Vector Bundles, Projective Varieties and Moduli Spaces: Theoretical and Computational Aspects",
+          "organization": "University of Florence",
+          "detail": "Principal investigator. Grant for young researchers.",
+          "start": "2000-02-01",
+          "end": "2001-01-31"
+        }
+      ]
+    },
+    {
+      "id": "supervision",
+      "title": "PhD supervision",
+      "entries": [
+        {
+          "title": "Matteo Calosci, PhD in Mathematics",
+          "organization": "University of Florence, University of Perugia, INdAM and CIAFM",
+          "detail": "Cycle XXXIX. Topic: “Formalization of Universal Algebra in Univalent Foundations”.",
+          "start": "2023-11-01",
+          "end": "present"
+        },
+        {
+          "title": "Nicola Balestra, PhD in Artificial Intelligence",
+          "organization": "Italian National PhD Programme in Artificial Intelligence, Health and Life Sciences area",
+          "detail": "Cycle XXXIX. Co-supervisor; principal supervisor: Gianluca Amato.",
+          "start": "2023-11-01",
+          "end": "present"
+        },
+        {
+          "title": "Andrea Gabrielli, PhD in Mathematics",
+          "organization": "University of Florence",
+          "detail": "Cycle XXX. Thesis: “Defining, calculating and reasoning in Higher-Order Logic: Complex and Hypercomplex Analysis and applications”.",
+          "start": "2018-10-22"
+        },
+        {
+          "title": "Clelia Lomuto, PhD in Mathematics",
+          "organization": "University of Florence",
+          "detail": "Cycle XX. Thesis: “Formalization of Abstract Simplicial Homology in The Higher Order Logic”.",
+          "start": "2009-06-20"
+        }
+      ]
+    },
+    {
+      "id": "affiliations",
+      "title": "Affiliations",
+      "entries": [
+        {
+          "title": "Scuola Matematica Interuniversitaria (SMI)",
+          "start": "2024-04-27",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.smi-math.unipr.it/"
+            }
+          ]
+        },
+        {
+          "title": "Associazione Italiana per l’Intelligenza Artificiale (AIxIA)",
+          "start": "2023-01-01",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://aixia.it/"
+            }
+          ]
+        },
+        {
+          "title": "Associazione Italiana di Logica e sue Applicazioni (AILA)",
+          "start": "2020-01-01",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.ailalogica.it/"
+            }
+          ]
+        },
+        {
+          "title": "Unione Matematica Italiana (UMI)",
+          "start": "2020-01-01",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://umi.dm.unibo.it/"
+            }
+          ]
+        },
+        {
+          "title": "Florence Center for Data Science",
+          "organization": "University of Florence",
+          "start": "2019-05-01",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://datascience.unifi.it/"
+            }
+          ]
+        },
+        {
+          "title": "LOG-LAB – Logic and Philosophy of Science, Florence",
+          "organization": "University of Florence",
+          "start": "2007-03-16",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.letterefilosofia.unifi.it/cmpro-v-p-449.html"
+            }
+          ]
+        },
+        {
+          "title": "GNSAGA, Istituto Nazionale di Alta Matematica (INdAM)",
+          "start": "1996-01-01",
+          "end": "present",
+          "links": [
+            {
+              "label": "Website",
+              "url": "https://www.altamatematica.it/gnsaga/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
