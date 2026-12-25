@@ -56,6 +56,8 @@ The Talks page reads the optional `data/talks.json` snapshot. It uses stable
 talk IDs and an optional `publications` mapping from BibTeX keys to `presented`
 or `discussed`. The build generates the links in both directions. It fails on
 unknown publication keys so a talk cannot silently link to a missing record.
+Talks are listed by year, newest first, with their event, place, date, and
+category.
 
 From a standalone clone of this repository:
 
@@ -82,7 +84,7 @@ pushed to `main` trigger a build and deployment to <https://maggesi.github.io/>.
 ## Licensing
 
 The [BSD 3-Clause License](LICENSE-BSD-3-Clause) applies to the original code
-and configuration in `Makefile`, `_quarto.yml`, `styles.css`,
+and configuration in `Makefile`, `_quarto.yml`, `theme.scss`, `styles.css`,
 `scripts/check_site.py`, `scripts/clean.py`, and `.github/workflows/publish.yml`.
 
 Website text, photographs, CVs, publications, data, and third-party materials

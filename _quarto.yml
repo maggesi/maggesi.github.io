@@ -14,6 +14,9 @@ website:
     position: below-navbar
     dismissable: false
   navbar:
+    title: false
+    search: false
+    collapse: false
     left:
       - href: index.qmd
         text: Home
@@ -25,7 +28,7 @@ website:
 format:
   html:
     lang: en
-    theme: cosmo
+    theme: [default, theme.scss]
     css: styles.css
     toc: false
 

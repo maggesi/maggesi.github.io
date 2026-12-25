@@ -2,6 +2,8 @@
 title: "Marco Maggesi"
 ---
 
+![](assets/marco-maggesi.jpg){.portrait fig-alt="Marco Maggesi" width=595 height=480}
+
 I am an associate professor of mathematical logic at the University of
 Florence, in the Department of Mathematics and Computer Science “Ulisse Dini”.
 My research includes the formalization of mathematics and the use of proof

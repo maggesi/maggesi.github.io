@@ -1,11 +1,121 @@
+/* One left-aligned column shared by the menu, the notice and the text. */
 :root {
-  --prototype-accent: #315a7d;
+  --text-width: 41rem;
+  --page-margin: clamp(1.25rem, 9vw, 8rem);
+  --page-width: calc(var(--text-width) + 2 * var(--page-margin));
 }
 
-.quarto-title-block .title {
-  color: var(--prototype-accent);
+#quarto-content.page-layout-article {
+  display: block;
+  margin: 0;
+  padding: 0;
 }
 
-main.content {
-  max-width: 52rem;
+#quarto-content > main.content {
+  max-width: var(--page-width);
+  margin: 0 0 5rem;
+  padding: 0 var(--page-margin);
+}
+
+#quarto-margin-sidebar {
+  display: none;
+}
+
+/* Menu: a line of ordinary links. */
+#quarto-header .navbar {
+  border: 0;
+  padding: clamp(1rem, 4vw, 3rem) 0 0;
+}
+
+#quarto-header .navbar-container {
+  justify-content: flex-start;
+  margin: 0;
+  max-width: var(--page-width);
+  padding: 0 var(--page-margin);
+}
+
+#quarto-header .navbar-nav {
+  flex-direction: row;
+  gap: 1.25rem;
+}
+
+#quarto-header .navbar-nav .nav-link {
+  padding: 0;
+  text-decoration: underline;
+}
+
+#quarto-header .navbar-nav .nav-link.active {
+  text-decoration: none;
+}
+
+/* Notice: plain text, without a coloured box. */
+#quarto-announcement {
+  background: none;
+  border: 0;
+  color: inherit;
+  display: block;
+  font-size: 0.9rem;
+  font-style: italic;
+  margin: 0;
+  max-width: var(--page-width);
+  padding: 0.75rem var(--page-margin) 0;
+}
+
+#quarto-announcement .bi {
+  display: none;
+}
+
+/* Titles: no rules or colours. */
+#title-block-header {
+  margin: 2rem 0 1.25rem;
+}
+
+main h2 {
+  border: 0;
+  margin: 2rem 0 0.6rem;
+  padding: 0;
+}
+
+/* References: hanging indent from the left edge of the column. */
+#refs {
+  margin-left: 0;
+  padding-left: 0;
+  text-indent: 0;
+}
+
+#refs div.csl-entry {
+  margin: 0 0 0.8rem;
+  overflow-wrap: anywhere;
+  padding-left: 1.5rem;
+  text-indent: -1.5rem;
+}
+
+/* BibTeX: one colour. */
+pre.sourceCode code span {
+  color: inherit;
+}
+
+/* Entries on the Talks page. */
+main h3 {
+  margin: 1.4rem 0 0.2rem;
+}
+
+main h3 ~ p {
+  margin-bottom: 0.2rem;
+}
+
+/* Homepage portrait: beside the text, or above it on narrow screens. */
+img.portrait {
+  float: right;
+  height: auto;
+  margin: 0.3rem 0 1rem 1.5rem;
+  width: 13rem;
+}
+
+@media (max-width: 36rem) {
+  img.portrait {
+    display: block;
+    float: none;
+    margin: 0 0 1rem;
+  }
 }

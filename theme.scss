@@ -1,0 +1,23 @@
+/*-- scss:defaults --*/
+
+// A plain light page: black on white, system fonts, blue links.
+$font-family-sans-serif: Charter, "Bitstream Charter", "Source Serif 4", Georgia, "Times New Roman", serif;
+$font-size-root: 17px;
+$line-height-base: 1.45;
+
+$body-bg: #fff;
+$body-color: #111;
+$link-color: #0000c8;
+$link-decoration: underline;
+
+$headings-font-weight: 700;
+$h1-font-size: 1.6rem;
+$h2-font-size: 1.2rem;
+$h3-font-size: 1.05rem;
+
+$navbar-bg: #fff;
+$navbar-fg: #0000c8;
+$navbar-hl: #111;
+
+$enable-rounded: false;
+$enable-shadows: false;
