@@ -1,11 +1,38 @@
 {
+  "tenors-2026-future-of-mathematics": {
+    "title": "The Future of Mathematics? From Formal Proofs to Artificial Intelligence",
+    "date": "2026-11-25",
+    "event": "TENORS Doctoral Days – Tensors: geometry, optimization, and applications",
+    "place": "Florence, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://tenors-network.eu/tenors-doctoral-days/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1O630tdt47GTxmQ9fbRS6Katwbfhygmv1/view"
+      },
+      {
+        "label": "Lean demo",
+        "url": "https://drive.google.com/file/d/18-ZPQClIvVjoHPU3cMVspX71zyhQIEjv/view"
+      }
+    ]
+  },
   "colombaria-2026-neuro-symbolic-methods": {
     "title": "Metodi neuro-simbolici in matematica",
     "date": "2026-05-28",
-    "event": "Le fragilità dell’intelligenza artificiale · Accademia La Colombaria",
+    "event": "Le fragilità dell’intelligenza artificiale (lecture series)",
+    "place": "Accademia La Colombaria, Florence, Italy",
+    "category": "invited",
     "links": [
       {
-        "label": "Event programme",
+        "label": "Event",
+        "url": "https://www.colombaria.it/evento/le-fragilita-dellintelligenza-artificiale-3/"
+      },
+      {
+        "label": "Programme",
         "url": "https://www.colombaria.it/le-fragilita-dellintelligenza-artificiale/"
       },
       {
@@ -14,13 +41,42 @@
       }
     ]
   },
+  "dekla-2025-holms": {
+    "title": "HOLMS – HOL Light library for Modal Systems",
+    "date": "2025-06-24",
+    "event": "DeKLA workshop 2025",
+    "place": "Urbino, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Project",
+        "url": "https://prin.unica.it/dekla/"
+      }
+    ]
+  },
+  "stem-2025-proof-assistants": {
+    "title": "Proof Assistants in Higher Education",
+    "date": "2025-05-30",
+    "event": "Innovative STEM teaching in Higher Education: from theory to action",
+    "place": "Florence, Italy",
+    "category": "conference",
+    "joint_speaker": "Luigi Barletti",
+    "links": [
+      {
+        "label": "Poster",
+        "url": "https://www.forlilpsi.unifi.it/upload/sub/Public_Engagement_div/Eventi/2025/Ranieri/Locandina_A3_STEM5DAYS.pdf"
+      }
+    ]
+  },
   "cagliari-2025-universal-algebra": {
     "title": "Explaining Universal Algebra to the Computer: Formal Foundations and Emerging Directions",
     "date": "2025-05-08",
-    "event": "Logic seminar · University of Cagliari",
+    "event": "Logic seminar",
+    "place": "University of Cagliari, Italy",
+    "category": "invited",
     "links": [
       {
-        "label": "Seminar announcement and abstract",
+        "label": "Announcement",
         "url": "https://web.unica.it/unica/en/news_avvisi_s1.page?contentId=AVS495726"
       }
     ],
@@ -28,19 +84,595 @@
       "amato2025displayed": "discussed"
     }
   },
+  "urbino-2024-artificial-mathematics": {
+    "title": "Artificial Mathematics",
+    "date": "2024-12-12",
+    "event": "Department seminar, University of Urbino",
+    "place": "Urbino, Italy (online)",
+    "category": "invited",
+    "links": []
+  },
+  "overlay-2024-holms": {
+    "title": "Growing HOLMS, a HOL Light Library for Modal Systems",
+    "date": "2024-11-28",
+    "event": "OVERLAY 2024 – 6th International Workshop on Artificial Intelligence and Formal Verification, Logic, Automata, and Synthesis",
+    "place": "Bolzano, Italy",
+    "category": "conference",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://overlay.uniud.it/workshop/2024/"
+      },
+      {
+        "label": "Programme",
+        "url": "https://overlay.uniud.it/workshop/2024/program/"
+      },
+      {
+        "label": "Paper",
+        "url": "https://ceur-ws.org/Vol-3904/paper5.pdf"
+      }
+    ],
+    "publications": {
+      "bilotta2024growing": "presented"
+    }
+  },
+  "bonn-2024-provability-logic": {
+    "title": "Mechanising Gödel–Löb Provability Logic in HOL Light",
+    "date": "2024-08-08",
+    "event": "Trimester Program “Prospects of Formal Mathematics”, Seminar Series",
+    "place": "Hausdorff Research Institute for Mathematics, Bonn, Germany",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.mathematics.uni-bonn.de/him/programs/past/him-trimester-program-prospects-of-formal-mathematics"
+      },
+      {
+        "label": "Seminar page",
+        "url": "https://www.mathematics.uni-bonn.de/him/video-recordings/tp_2024_02_seminar_video/seminar_series#speaker39"
+      },
+      {
+        "label": "Recording",
+        "url": "https://youtu.be/ww3aeaIQNFk"
+      }
+    ],
+    "publications": {
+      "maggesi2023mechanising": "discussed"
+    }
+  },
+  "florence-2024-matematica-formale": {
+    "title": "Matematica formale per la metateoria e la simulazione dei sistemi complessi",
+    "date": "2024-05-22",
+    "event": "Simposio su Sistema, Complessità e Natura",
+    "place": "Fondazione Futuro delle Città, Florence, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1W_PQiJgh5tFAI9EXugvjVrVxSLWQVPXz/view"
+      }
+    ]
+  },
+  "dirigentiscuola-2023-strumenti-ai": {
+    "title": "Strumenti didattico–visivi per l’introduzione dell’AI",
+    "date": "2023-12-14",
+    "event": "Chi ha paura dell’AI? (DirigentiScuola Toscana)",
+    "place": "Florence, Italy",
+    "category": "outreach",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.dirigentiscuola.org/notizia-regionale/dirigentiscuola-toscana-convegno-sullintelligenza-artificiale/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1xJaGb4HM-8L0V4l7Ry2_KXeIswl_8s7c/view"
+      }
+    ]
+  },
+  "crs-2023-intelligenza-percepita": {
+    "title": "Intelligenza Percepita",
+    "date": "2023-02-27",
+    "event": "Etica e robotica. Verso la società dell’intelligenza artificiale (CRS Toscana)",
+    "place": "Florence, Italy",
+    "category": "outreach",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://centroriformastato.it/iniziativa/etica-e-robotica-verso-la-societa-dellintelligenza-artificiale/"
+      }
+    ]
+  },
   "itaca-2022-categories-bicategories": {
     "title": "Categories and Bicategories in UniMath",
     "date": "2022-12-22",
     "event": "3rd ItaCa Workshop",
+    "place": "Pisa, Italy",
+    "category": "invited",
     "links": [
+      {
+        "label": "Event",
+        "url": "https://progetto-itaca.github.io/ItaCa-22/"
+      },
       {
         "label": "Programme",
         "url": "https://progetto-itaca.github.io/ItaCa-22/programme/"
       },
       {
-        "label": "Speaker page and recording link",
-        "url": "https://progetto-itaca.github.io/ItaCa-22/speakers/"
+        "label": "Abstract",
+        "url": "https://progetto-itaca.github.io/ItaCa-22/assets/abstracts/maggesi.txt"
+      },
+      {
+        "label": "Recording",
+        "url": "https://www.youtube.com/watch?v=bS6Wa2EB_E8"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/111d4pBtr_x62onwVO7KAGeDIVE9se0Uj/view"
+      }
+    ],
+    "publications": {
+      "ahrens2021bicategories": "discussed"
+    }
+  },
+  "florence-2022-quaternionic-analysis": {
+    "title": "Explaining Basic Quaternionic Analysis to the Computer",
+    "date": "2022-12-19",
+    "event": "Incontro Nazionale di Analisi Ipercomplessa",
+    "place": "Florence, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://gecogedi.dimai.unifi.it/event/1213/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1LrKs-8SdUwMqVNfPpEqbCL71qcVYUevL/view"
+      }
+    ],
+    "publications": {
+      "gabrielli2017formalizing": "discussed"
+    }
+  },
+  "tbilisi-2022-hol-light-library": {
+    "title": "The HOL Light library of formalized mathematics",
+    "date": "2022-09-23",
+    "event": "EuroProofNet Workshop on the development, maintenance, refactoring and search of large libraries of proofs",
+    "place": "Tbilisi, Georgia",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://europroofnet.github.io/wg4-meeting1/"
+      },
+      {
+        "label": "Slides (event site)",
+        "url": "https://europroofnet.github.io/_pages/WG4/Sep22/maggesi.pdf"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/14LjTgf0NTRFOtrzy044B5PhNv6lOZfmj/view"
       }
     ]
+  },
+  "apt-2022-provability-logic": {
+    "title": "Building proofs and countermodels in HOL Light of the provability logic GL",
+    "date": "2022-08-29",
+    "event": "Applied Proof Theory 2022 (APT22)",
+    "place": "Pescara, Italy",
+    "category": "conference",
+    "end_date": "2022-09-02",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.sci.unich.it/apt22/"
+      }
+    ],
+    "publications": {
+      "maggesi2023mechanising": "discussed"
+    }
+  },
+  "cats60-2022-bicategories": {
+    "title": "Bicategories in Univalent Foundations",
+    "date": "2022-06-24",
+    "event": "CATS60 – Celebrating Carlos Simpson’s 60th birthday",
+    "place": "Toulouse, France",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://bebtoen.wixsite.com/nedag/cats-60"
+      },
+      {
+        "label": "Schedule",
+        "url": "https://bebtoen.wixsite.com/nedag/cats60-schedules"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1snXs4i1CQ2wiVmaEzYK8zztDcGI-gh4k/view"
+      }
+    ],
+    "publications": {
+      "ahrens2021bicategories": "discussed"
+    }
+  },
+  "padua-2022-proof-assistants": {
+    "title": "From Algebraic Geometry to Proof Assistants",
+    "date": "2022-06-07",
+    "event": "How to solve your next math problem by computer. Three stories on proof-assistants",
+    "place": "University of Padua, Padua, Italy",
+    "category": "outreach",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.math.unipd.it/news/how-to-solve-your-next-math-problem-by-computer-three-stories-on-proof-assistants/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1s8f7hwh-GjhS5b_7FD9FgUyyk8z1VFdD/view"
+      }
+    ]
+  },
+  "padua-2022-bicategories": {
+    "title": "Bicategories in Univalent Foundations",
+    "date": "2022-05-31",
+    "event": "Seminar, Department of Mathematics “Tullio Levi-Civita”",
+    "place": "University of Padua, Padua, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1bM1Nk4oprpAH6cV2u5dNMFlw63EncY75/view"
+      }
+    ],
+    "publications": {
+      "ahrens2021bicategories": "discussed"
+    }
+  },
+  "naples-2022-machine-learning": {
+    "title": "Una introduzione visiva al Machine Learning e al Deep Learning",
+    "date": "2022-05-03",
+    "event": "Intelligenza Artificiale e Humanities: una macchina senza qualità",
+    "place": "ISPF-CNR, Naples, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.ispf.cnr.it/en/eventi/intelligenza-artificiale-e-humanities-una-macchina-senza-qualita/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1oJwCXsblTXFwfc4877e598zobiF4IRJD/view"
+      }
+    ]
+  },
+  "florence-2022-matematica-artificiale": {
+    "title": "Matematica artificiale",
+    "date": "2022-01-19",
+    "event": "PhD programme in Mathematics, Computer Science and Statistics",
+    "place": "University of Florence, Florence, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/19VMykwbVv7xRCOLaqb47YlZn2lo98kIs/view"
+      }
+    ]
+  },
+  "indam-2021-artificial-mathematics": {
+    "title": "Artificial mathematics",
+    "date": "2021-10-27",
+    "event": "Giornata dei borsisti INdAM–Cofund, Istituto Nazionale di Alta Matematica",
+    "place": "Rome, Italy (online)",
+    "category": "invited",
+    "links": []
+  },
+  "pimo-2021-mobility-of-people": {
+    "title": "Studying the mobility of people and the spread of ideas through machine learning",
+    "date": "2021-04-23",
+    "event": "Models for people in motion in the Mediterranean basin (COST Action PIMo, WG2 workshop)",
+    "place": "Rome, Italy (online)",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.peopleinmotion-costaction.org/test/models-for-people-in-motion-in-the-mediterranean-basin-a-wg2-workshop-rome/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1EP2LppMGCxKgbHtLiZ53WkGhgj0jXb9J/view"
+      }
+    ]
+  },
+  "tallinn-2021-universal-algebra": {
+    "title": "Universal Algebra in UniMath",
+    "date": "2021-02-25",
+    "event": "Seminar, Department of Software Science, Tallinn University of Technology",
+    "place": "Tallinn, Estonia (online)",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1MeyYzrVNrgSBxI6xxes5Qmty1W4ilScX/view"
+      },
+      {
+        "label": "Coq demo",
+        "url": "https://drive.google.com/file/d/12bC08HM8Kv5lm_sLF_cz_nO7DDpF5CP-/view"
+      }
+    ],
+    "publications": {
+      "amato2020universal": "discussed"
+    }
+  },
+  "minikanren-2020-kanren-light": {
+    "title": "Kanren Light: A Dynamically Semi-Certified Interactive Logic Programming System",
+    "date": "2020-08-27",
+    "event": "miniKanren 2020 – miniKanren and Relational Programming Workshop (ICFP 2020)",
+    "place": "Online",
+    "category": "conference",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://icfp20.sigplan.org/home/minikanren-2020"
+      },
+      {
+        "label": "Talk page",
+        "url": "https://icfp20.sigplan.org/details/minikanren-2020-papers/3/Kanren-Light-A-Dynamically-Semi-Certified-Interactive-Logic-Programming-System"
+      },
+      {
+        "label": "Paper",
+        "url": "https://minikanren.org/workshop/2020/minikanren-2020-paper5.pdf"
+      }
+    ],
+    "publications": {
+      "maggesi2020kanren": "presented"
+    }
+  },
+  "hottuf-2020-universal-algebra": {
+    "title": "Universal Algebra in UniMath",
+    "date": "2020-07-05",
+    "event": "Workshop on Homotopy Type Theory/Univalent Foundations (HoTT/UF 2020), co-located with FSCD 2020",
+    "place": "Online",
+    "category": "conference",
+    "end_date": "2020-07-07",
+    "speaker": "Cosimo Perini Brogi",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://hott-uf.github.io/2020/"
+      },
+      {
+        "label": "Abstract",
+        "url": "https://hott-uf.github.io/2020/HoTTUF_2020_paper_13.pdf"
+      },
+      {
+        "label": "Recording",
+        "url": "https://youtu.be/3lFTiCv5CE0"
+      }
+    ],
+    "publications": {
+      "amato2020universal": "presented"
+    }
+  },
+  "teaselp-2020-private-types": {
+    "title": "Private types in Higher Order Logic Programming",
+    "date": "2020-05-28",
+    "event": "TEASE-LP 2020 – Workshop on Trends, Extensions, Applications and Semantics of Logic Programming",
+    "place": "Online",
+    "category": "conference",
+    "speaker": "Enrico Tassi",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.coalg.org/tease-lp/"
+      },
+      {
+        "label": "Abstract",
+        "url": "https://www.coalg.org/tease-lp/2020/private-types-in-higher-order-logic-programming/"
+      },
+      {
+        "label": "Recording",
+        "url": "https://video.leidenuniv.nl/media/t/1_98olqub2"
+      }
+    ],
+    "publications": {
+      "maggesi2020private": "presented"
+    }
+  },
+  "djerba-2020-bicategories": {
+    "title": "Bicategories in Univalent Foundations",
+    "date": "2020-02-04",
+    "event": "Algebra and Algorithms",
+    "place": "Djerba, Tunisia",
+    "category": "conference",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://sites.google.com/view/algebralgorithms2020"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1L5GVXmhXK-E_OpHRhlIJDBDo49ETKpkU/view"
+      }
+    ],
+    "publications": {
+      "ahrens2019bicategories": "discussed"
+    }
+  },
+  "popl-2020-reduction-monads": {
+    "title": "Reduction Monads and Their Signatures",
+    "date": "2020-01-19",
+    "event": "POPL 2020 – 47th ACM SIGPLAN Symposium on Principles of Programming Languages",
+    "place": "New Orleans, USA",
+    "category": "conference",
+    "end_date": "2020-01-25",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://popl20.sigplan.org/"
+      },
+      {
+        "label": "Talk page, slides and recording",
+        "url": "https://popl20.sigplan.org/details/POPL-2020-Research-Papers/28/Reduction-Monads-and-Their-Signatures"
+      }
+    ],
+    "publications": {
+      "ahrens2020reduction": "presented"
+    }
+  },
+  "colombaria-2019-bitcoin": {
+    "title": "Bitcoin, criptovalute e contratti intelligenti",
+    "date": "2019-06-13",
+    "event": "Mutamenti del pensiero matematico (lecture series)",
+    "place": "Accademia La Colombaria, Florence, Italy",
+    "category": "outreach",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1B9XSuET06Jm_MihM3YmHmQGpOSMGlXc9/view"
+      }
+    ]
+  },
+  "fds-2019-theorems-as-data": {
+    "title": "Theorems as Data",
+    "date": "2019-06-10",
+    "event": "First Workshop of the Florence Center for Data Science",
+    "place": "Florence, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://datascience.unifi.it/index.php/2019/05/27/fds-first-meeting/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/16EXJGVNjXNzlJjx0vNijLDNRf0W4RYTB/view"
+      }
+    ]
+  },
+  "colombaria-2019-metodi-formali": {
+    "title": "Metodi formali in matematica",
+    "date": "2019-05-30",
+    "event": "Mutamenti del pensiero matematico (lecture series)",
+    "place": "Accademia La Colombaria, Florence, Italy",
+    "category": "outreach",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1i16w5uwGsrOTDDrGV6TXTIC5cuxGjN_w/view"
+      }
+    ]
+  },
+  "inria-2019-hypercomplex-analysis": {
+    "title": "Formalizing (hyper)complex analysis",
+    "date": "2019-05-14",
+    "event": "Seminar, Team Marelle, INRIA",
+    "place": "Sophia-Antipolis, France",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1piGXTdliliq8dR1dDFHrIMG-kYAh1Q7n/view"
+      }
+    ],
+    "publications": {
+      "gabrielli2017formalizing": "discussed"
+    }
+  },
+  "pavia-2019-metodi-formali": {
+    "title": "Metodi formali per la pratica matematica",
+    "date": "2019-04-15",
+    "event": "Teoria della dimostrazione: Tra matematica e filosofia (Associazione Studentesca Matematica Pavese)",
+    "place": "Collegio Ghislieri, Pavia, Italy",
+    "category": "outreach",
+    "links": []
+  },
+  "bologna-2019-formal-methods": {
+    "title": "Formal Methods for the Working Mathematician",
+    "date": "2019-01-24",
+    "event": "PhD programme in Mathematics",
+    "place": "University of Bologna, Bologna, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/10NdXGKG0VkAgDL533jldJFkbgSxxBeVa/view"
+      }
+    ]
+  },
+  "itp-2017-quaternionic-analysis": {
+    "title": "Formalizing Basic Quaternionic Analysis",
+    "date": "2017-09-26",
+    "event": "ITP 2017 – 8th International Conference on Interactive Theorem Proving",
+    "place": "Brasília, Brazil",
+    "category": "conference",
+    "end_date": "2017-09-29",
+    "links": [],
+    "publications": {
+      "gabrielli2017formalizing": "presented"
+    }
+  },
+  "florence-2017-computabilita": {
+    "title": "Teoria della computabilità in HOL",
+    "date": "2017-05-05",
+    "event": "Seminario di Logica e Filosofia della Scienza",
+    "place": "Florence, Italy",
+    "category": "outreach",
+    "links": [
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1eP5_FuZIYKui5G5gaOcEtySzW_eiMIHk/view"
+      }
+    ]
+  },
+  "fpfm-2017-de-bruijn-monads": {
+    "title": "De Bruijn Monads",
+    "date": "2017-04-26",
+    "event": "FPFM 2017 – Workshop on Foundations for the Practical Formalization of Mathematics",
+    "place": "Nantes, France",
+    "category": "conference",
+    "end_date": "2017-04-27",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://fpfm.github.io/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1jtCxinu6qYpX5Hmcq4usLYIeCE59fj4I/view"
+      }
+    ]
+  },
+  "gncs-2017-metric-spaces": {
+    "title": "A formalization of metric spaces in HOL Light",
+    "date": "2017-02-08",
+    "event": "GnCS 2017 – Geometry and Computer Science",
+    "place": "Pescara, Italy",
+    "category": "invited",
+    "links": [
+      {
+        "label": "Event",
+        "url": "https://www.sci.unich.it/gncs2017/"
+      },
+      {
+        "label": "Slides",
+        "url": "https://drive.google.com/file/d/1zkalvZydWhl2cutHlKmATfUcMpOh8xXy/view"
+      }
+    ],
+    "publications": {
+      "maggesi2018formalization": "discussed"
+    }
+  },
+  "beijing-2016-lci-cycles": {
+    "title": "Some elementary remarks on lci algebraic cycles",
+    "date": "2016-09",
+    "event": "Seminar, Academy of Mathematics and Systems Science",
+    "place": "Chinese Academy of Sciences, Beijing, China",
+    "category": "invited",
+    "links": [],
+    "publications": {
+      "maggesi2018elementary": "discussed"
+    }
   }
 }
