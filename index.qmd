@@ -6,8 +6,29 @@ title: "Marco Maggesi"
 
 I am an associate professor of mathematical logic at the University of
 Florence, in the Department of Mathematics and Computer Science “Ulisse Dini”.
-My research includes the formalization of mathematics and the use of proof
-assistants to verify mathematical proofs.
 
-[Curriculum vitae](curriculum.qmd) ·
-[University profile](https://cercachi.unifi.it/p-doc2-0-0-A-3f2b3429332731.html)
+My work lies at the intersection of logic, geometry, and computer science, with
+particular interest in the formalization of mathematics and computer-assisted
+reasoning. My background is in geometry: I started out in algebraic geometry,
+working on moduli spaces of vector bundles, and geometry remains one of the
+subjects I like to formalize.
+
+My [University of Florence profile](https://cercachi.unifi.it/p-doc2-0-0-A-3f2b3429332731.html)
+has my contact details and teaching information.
+
+## Research profiles
+
+[ORCID](https://orcid.org/0000-0003-4380-7691) ·
+[DBLP](https://dblp.org/pid/66/1058.html) ·
+[arXiv](https://arxiv.org/a/maggesi_m_1.html) ·
+[HAL](https://cv.hal.science/marco-maggesi) ·
+[FloRe](https://flore.unifi.it/cris/rp/rp17540) ·
+[Google Scholar](https://scholar.google.com/citations?user=6gKIFL4AAAAJ) ·
+[Scopus](https://www.scopus.com/authid/detail.uri?authorId=6505841558)
+
+## Code and social media
+
+[GitHub](https://github.com/maggesi) ·
+[Bitbucket](https://bitbucket.org/maggesi/workspace/repositories/) ·
+[LinkedIn](https://www.linkedin.com/in/marco-maggesi-9987257/) ·
+[X](https://x.com/marcomaggesi)
